@@ -1,14 +1,11 @@
-= Introduction =
 Source code is often packed for download as a TAR (Tape ARchive) file, that is a standard format in the Unix/Linux world. These files have a <tt>.tar</tt> extension; they can also be compressed, the extension is <tt>.tar.gz</tt> or <tt>.tar.bz2</tt> in these cases. There are several ways to unpack these files.
 
-= tar =
 If you have MinGW/MSYS or Cygwin installed, you can use the <tt>tar</tt> command to unpack such files:
    tar xvf  <.tar file>
    tar xzvf <.tar.gz file>
    tar xjvf <.tar.bz2 file>
 See the [http://unixhelp.ed.ac.uk/CGI/man-cgi?tar tar man page] for more information.
 
-= 7-Zip =
 Another option is to install 7-Zip, which has a nice graphical user interface. 7-Zip can also be used to unpack many other formats and to create tar files (amongst others).
 
 # Download and install 7-Zip from [http://www.7-zip.org/ 7-zip.org]. If you do not want to use 7-Zip as a command line tool, skip the next steps.
