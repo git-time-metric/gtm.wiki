@@ -1,0 +1,1 @@
+GTM subscribes to your editor's events, such as reading and writing, to save tiny event files in a directory `.gtm` within the root of the Git project directory.  The event files are timestamp by [Unix time](https://github.com/git-time-metric/gtm/wiki/_new).
