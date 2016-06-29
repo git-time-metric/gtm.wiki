@@ -90,3 +90,9 @@ The basic logic for this is the following:
 *If we are looking at the same file from the last event do nothing if it's been less than 30 seconds, otherwise call `gtm record <path/file>` and save the current path/file to compare to the next trigger event.*
 
 Keep in mind the `gtm record` command is fast and you shouldn't notice any delays.  If you do, something is not correct with the implementation of the plugin-in. 
+
+Another concern when writing plugins is how you determine where the gtm executable installed.  Try using the logic in `find_gtm_path()` if possible.
+
+Lastly let the user know when you can't find the gtm executable and that they may need to install gtm or update their path and where to go for further information.
+
+That's it!
