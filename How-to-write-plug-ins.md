@@ -1,4 +1,4 @@
-Plug-ins are very simple to write.  In a nutshell, you subscribe to key editor events and call `gtm record <file-path>` in response to those events.
+Plug-ins are very simple to write.  In a nutshell, you subscribe to key editor events and call `gtm record <path/file>` in response to those events.
 
 The best way to learn is by example.  Here's the Sublime plug-in.
 
@@ -81,4 +81,12 @@ class GTM(sublime_plugin.EventListener):
 
             if return_code != 0:
                 sublime.error_message(GTM.record_err)
+```
+
+First thing to determine is what events to subscribe to for an editor.  Typically you want to listen for saving, gain focus, keyboard and sometimes mouse events.  However you want to only call `gtm record` when necessary.
+
+The basic logic for this is the following:
+
+```
+If we are looking at the same file from the last event do nothing if it's been less than 30 seconds, otherwise call `gtm record <path/file>` and save the current file to compare to the next trigger event.  
 ```
