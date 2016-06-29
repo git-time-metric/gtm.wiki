@@ -87,4 +87,4 @@ First thing to determine is what events to subscribe to for an editor.  Typicall
 
 The basic logic for this is the following:
 
-*If we are looking at the same file from the last event do nothing if it's been less than 30 seconds, otherwise call `gtm record <path/file>` and save the current file to compare to the next trigger event.*
+*If we are looking at the same file from the last event do nothing if it's been less than 30 seconds, otherwise call `gtm record <path/file>` and save the current path/file to compare to the next trigger event.*
