@@ -4,4 +4,6 @@ After your are done editing your files and then commit your work, GTM is trigger
 
 An epoch window is calculated as the following `( Unix time of event / 60 ) * 60`.  [Here's an example in Go.](https://play.golang.org/p/aPuD7QJU45)  Keep in mind this integer division and the result will be truncated.
 
-For the set of files in the epoch window, each file is allocated a percentage of the time (60 seconds) based on the number of events for that file vs the total number of events for all files in the window. In addition, idle event time may be added for inactivity (no editor events are trigerred) of up to two minutes.
+For the set of files in the epoch window, each file is allocated a percentage of the time (60 seconds) based on the number of events for that file vs the total number of events for all files in the window. In addition, idle event time may be added for inactivity (no editor events are triggered) of up to two minutes.
+
+
