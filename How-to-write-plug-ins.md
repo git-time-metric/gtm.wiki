@@ -1,4 +1,4 @@
-Plug-ins are very simple to write.  In nutshell, you subscribe to key editor events and call `gtm record <file-path>`.
+Plug-ins are very simple to write.  In a nutshell, you subscribe to key editor events and call `gtm record <file-path>` in response to those events.
 
 The best way to learn is by example.  Here's the Sublime plug-in.
 
