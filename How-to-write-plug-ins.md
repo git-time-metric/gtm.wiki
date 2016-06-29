@@ -83,15 +83,13 @@ class GTM(sublime_plugin.EventListener):
                 sublime.error_message(GTM.record_err)
 ```
 
-First thing to determine is what events to subscribe to for an editor.  Typically you want to listen for saving, gain focus, keyboard and sometimes mouse events.  However you want to only call `gtm record` when necessary.
+First thing to determine is what events to subscribe to for an editor.  Typically you want to listen for saving, gain focus, keyboard and sometimes mouse events. The specific event names and when they are triggered will vary slightly by editor. 
 
-The basic logic for this is the following:
-
-*If we are looking at the same file from the last event do nothing if it's been less than 30 seconds, otherwise call `gtm record <path/file>` and save the current path/file to compare to the next trigger event.*
+However you want to only call `gtm record` when necessary. If we are looking at the same file from the last event do nothing if it has been less than 30 seconds, otherwise call `gtm record <path/file>` and save the current path/file to compare to the next triggered event.
 
 Keep in mind the `gtm record` command is fast and you shouldn't notice any delays.  If you do, something is not correct with the implementation of the plugin-in. 
 
-Another concern when writing plugins is how you determine where the gtm executable installed.  Try using the logic in `find_gtm_path()` if possible.
+Another concern when writing plug-ins is how you determine where the gtm executable is installed.  Try using the logic in `find_gtm_path()` if possible.
 
 Lastly let the user know when you can't find the gtm executable and that they may need to install gtm or update their path and where to go for further information.
 
