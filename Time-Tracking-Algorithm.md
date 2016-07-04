@@ -1,4 +1,4 @@
-GTM plug-ins subscribe to editor's events, such as reading and writing, to save tiny event files in a directory within the root of the Git project directory.  The event files are created from the plugin by calling `gtm record <path/file>`. 
+GTM plug-ins listen for editor events, such as reading and writing, to save tiny event files in a directory within the root of the Git project directory.  The event files are created from the plugin by calling `gtm record <path/file>`. 
 
 Each event file is timestamped by [Unix time](https://github.com/git-time-metric/gtm/wiki/_new) and contains the relative path of the file being tracked. 
 ```
