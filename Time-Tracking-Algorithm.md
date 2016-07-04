@@ -1,4 +1,6 @@
-GTM plug-ins subscribe to editor's events, such as reading and writing, to save tiny event files in a directory within the root of the Git project directory.  The event files are timestamped by [Unix time](https://github.com/git-time-metric/gtm/wiki/_new) and contain the relative path of the file being tracked. 
+GTM plug-ins subscribe to editor's events, such as reading and writing, to save tiny event files in a directory within the root of the Git project directory.  The event files are created from the plugin by calling `gtm record <path/file>`. 
+
+Each event file is timestamped by [Unix time](https://github.com/git-time-metric/gtm/wiki/_new) and contains the relative path of the file being tracked. 
 ```
 .gtm
 ├── 1467590059.event
@@ -16,7 +18,7 @@ GTM plug-ins subscribe to editor's events, such as reading and writing, to save 
 > cat .gtm/1467591763.event
 appveyor.yml
 ```
-The event files are only created as needed to properly track the time spent in a file.  For example, if you are reading and writing a single file an event file will only be created every 30 seconds.
+These event files are only created as needed to properly track the time spent in a file.  For example, if you are reading and writing a single file an event file will only be created every 30 seconds.
 
 After your are done editing your files and then commit your work, GTM is triggered via a Git post commit hook to calculate the time spent.  The algorithm organizes all event files into one minute epoch windows.
 
