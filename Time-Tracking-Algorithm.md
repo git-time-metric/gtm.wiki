@@ -20,7 +20,7 @@ appveyor.yml
 ```
 These event files are only created as needed to properly track the time spent in a file.  For example, if you are reading and writing a single file an event file will only be created every 30 seconds.
 
-After your are done editing your files and then commit your work, `gtm commit -yes` is called via a Git post commit hook to calculate the time spent.  The algorithm organizes all event files into one minute epoch windows.
+After your are done editing your files and then commit your work, `gtm commit --yes` is called via a Git post commit hook to calculate the time spent.  The algorithm organizes all event files into one minute epoch windows.
 
 An epoch window is calculated as the following `( Unix time of event / 60 ) * 60`.  [Here's an example in Go.](https://play.golang.org/p/aPuD7QJU45)  Keep in mind this is integer division and the result will be truncated.
 
