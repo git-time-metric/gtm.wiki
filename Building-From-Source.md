@@ -12,3 +12,17 @@ Feel free to review the [Vagrantfile](https://github.com/git-time-metric/gtm/blo
 
 You can also consult the [.travis.yml](https://github.com/git-time-metric/gtm/blob/master/.travis.yml) and [appveyor.yml](https://github.com/git-time-metric/gtm/blob/master/appveyor.yml) build configuration files.
 
+If you are building locally this recipe should work for properly setup Go environments.
+
+```
+go get -d github.com/git-time-metric/git2go
+cd $GOPATH/src/github.com/git-time-metric/git2go
+git checkout next
+git submodule update --init
+make install
+
+cd $GOPATH/src/github.com/git-time-metric/gtm
+go get -t -v ./...
+go test ./...
+go install
+```
