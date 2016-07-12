@@ -21,7 +21,9 @@ git checkout next
 git submodule update --init
 make install
 
-cd $GOPATH/src/github.com/git-time-metric/gtm
+cd $GOPATH/src/github.com/git-time-metric
+git clone https://github.com/git-time-metric/gtm.git
+cd gtm
 go get -t -v ./...
 go test ./...
 go install
