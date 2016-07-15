@@ -1,4 +1,4 @@
-1. What if I get **! [rejected] refs/notes/gtm-data -> refs/notes/gtm-data  (non-fast-forward)** when trying to `git fetchgtm` or `go pushgtm`?
+1. What if I get  ***! [rejected] refs/notes/gtm-data -> refs/notes/gtm-data  (non-fast-forward)***  when trying to `git fetchgtm` or `git pushgtm`?
 
 You are getting this because at some point you `git push` but didn't also `git pushgtm` which pushes the gtm note data.
 
