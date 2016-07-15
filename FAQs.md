@@ -10,3 +10,5 @@ git notes --ref gtm-data merge -v origin/gtm-data
 git pushgtm
 ```
 If you always `git fetchgtm` and `git pushgtm` anytime you normally `git fetch` and `git push` you should be able to avoid merging.
+
+Here's some additional information on [StackOverflow](http://stackoverflow.com/a/16269354)
