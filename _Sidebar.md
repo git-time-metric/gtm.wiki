@@ -1,1 +1,11 @@
 - [Home](https://github.com/git-time-metric/gtm/wiki)
+- Usage
+	- [Initialization]()
+	- [Recording Time]()
+	- [Check Status]()
+	- [Commit Time]()
+	- [Reporting]()
+- [Plugins](https://github.com/git-time-metric/gtm/wiki/Editor-Plugins.md)
+- [Time Tracking Algorithm](https://github.com/git-time-metric/gtm/wiki/Time-Tracking-Algorithm)
+- [Building From Source](https://github.com/git-time-metric/gtm/wiki/Building-From-Source.md)
+- [FAQs](https://github.com/git-time-metric/gtm/wiki/FAQs.md)
