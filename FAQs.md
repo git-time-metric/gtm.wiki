@@ -12,3 +12,9 @@ git pushgtm
 If you always `git fetchgtm` and `git pushgtm` anytime you normally `git fetch` and `git push` you should be able to avoid merging.
 
 Here's some additional information on [StackOverflow](http://stackoverflow.com/a/16269354)
+
+2. What happens when I use `git stash`?
+
+3. Why does the timeline seem to report incorrect times?
+
+4. Why does `gtm status` not always report the correct time?

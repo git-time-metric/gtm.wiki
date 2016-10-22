@@ -1,7 +1,7 @@
 - [Home](https://github.com/git-time-metric/gtm/wiki)
 - Usage
 	- [Initialize]()
-	- [Recording Time]()
+	- [Record Time]()
 	- [Check Status]()
 	- [Commit Time]()
 	- [Querying and Reporting]()
