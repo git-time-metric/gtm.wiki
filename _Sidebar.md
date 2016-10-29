@@ -1,6 +1,6 @@
 - [Home](https://github.com/git-time-metric/gtm/wiki)
 - Usage
-	- [Initialize Git Project](https://github.com/git-time-metric/gtm/wiki/Initialize_Git_Project)
+	- [Initialize Git Project](https://github.com/git-time-metric/gtm/wiki/Initialize-Git-Project)
 	- [Record Time]()
 	- [Check Status]()
 	- [Commit Time]()
