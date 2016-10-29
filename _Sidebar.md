@@ -2,9 +2,9 @@
 - Usage
 	- [Initialize Git Project](https://github.com/git-time-metric/gtm/wiki/Initialize-Git-Project)
 	- [Record Time](https://github.com/git-time-metric/gtm/wiki/Record-Time)
-	- [Check Status]()
-	- [Commit Time]()
-	- [Querying and Reporting]()
+	- [Check Status](https://github.com/git-time-metric/gtm/wiki/Check-Status)
+	- [Commit Time](https://github.com/git-time-metric/gtm/wiki/Commit-Time)
+	- [Querying and Reporting](https://github.com/git-time-metric/gtm/wiki/Querying-and-Reporting)
 - [Plugins](https://github.com/git-time-metric/gtm/wiki/Editor-Plugins)
 - [Time Tracking Algorithm](https://github.com/git-time-metric/gtm/wiki/Time-Tracking-Algorithm)
 - [Building From Source](https://github.com/git-time-metric/gtm/wiki/Building-From-Source)
