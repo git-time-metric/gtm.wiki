@@ -1,5 +1,3 @@
-## Initialize Time Tracking
-
 <pre>Usage: <b>gtm init</b> [-terminal] [-clear-tags] [-tags tag1,tag2]
 Initialize a git project for time tracking
 
