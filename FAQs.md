@@ -27,11 +27,15 @@ function git {
   case "$1" in
     init)
       output=$(gtm init)
-      echo "$output"
+      if [ $? -eq 0 ]; then
+        echo "$output"
+      fi
       ;;
     status)
       output=$(gtm status)
-      echo "$output"
+      if [ $? -eq 0 ]; then
+        echo "$output"
+      fi
       ;;
   esac
   return $rc
